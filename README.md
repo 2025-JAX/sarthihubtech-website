@@ -1,107 +1,142 @@
-# SarthiHub Tech – Official Website
+# SarthiHub Tech — Horizontal Storytelling Website
 
-A modern, animated, responsive website for **SarthiHub Tech**, an Ahmedabad-based custom software development company.
+> **Ideas in. Software out.**
+> A cinematic, horizontally-scrolling marketing site for SarthiHub Tech, an independent software studio in Ahmedabad, India — built with a single HTML file, vanilla JavaScript and a real-time 3D laptop rendered in Three.js.
 
-## About
+**Live site:** https://sarthihubtech-website-kocf.vercel.app/
 
-The website presents SarthiHub Tech's services, development approach, products, and contact information through a premium dark-themed design with smooth animations and interactive sections.
+---
 
-## Features
+## Highlights
 
-- Modern, responsive website design.
-- Dark charcoal and silver visual theme.
-- Animated, scroll-driven homepage experience.
-- Interactive navigation between website sections.
-- Dedicated services section.
-- Product showcase featuring:
-  - **PGWalla** – Housing-related product.
-  - **Vebbo** – Learning and education product.
-- Contact form for project enquiries.
-- Frequently Asked Questions (FAQ) section.
-- Smooth scrolling and interactive elements.
-- Mobile-friendly navigation.
-- Accessibility support, including reduced-motion preferences.
-- SEO-friendly page title and meta description.
+- **Horizontal scroll journey** — vertical scrolling drives a sticky horizontal track of 8 scenes (Intro → Craft → Idea → Process → Capabilities → Products → Contact → FAQs), with damped, frame-rate-independent motion.
+- **Procedural 3D laptop (Three.js r128)** — a fully procedural laptop with brushed-aluminium materials, studio-lit environment map, ports, speaker grilles, hinge, glossy bezel, a live-animated canvas screen and a 6-row keyboard. No external models or textures.
+- **Keycap-to-wordmark animation** — 13 hero keycaps lift off the keyboard, scatter, converge into **SARTHIHUB TECH**, ripple in a "snake wiggle" wave, and dock beneath the navbar as a wordmark.
+- **▶ Play film mode** — one-click auto-scroll through the whole story; any manual input cancels it.
+- **Cinema HUD** — scene counter, chapter pill, progress bar and caption beats that crossfade with scroll.
+- **Adaptive theming** — header, HUD and docked wordmark switch to dark mode over the dark Contact panel.
+- **Graceful fallbacks** — CSS-only 3D laptop when WebGL/Three.js is unavailable; fully stacked vertical layout on mobile (≤700px); `prefers-reduced-motion` support.
+- **SEO-ready** — meta description, canonical URL, Open Graph and Twitter cards, and JSON-LD (`Organization`, `WebSite`, `ItemList`, `FAQPage`).
+- **Accessible basics** — skip link, semantic landmarks, `aria-live` form status, keyboard-reachable navigation and `<details>` FAQs.
 
-## Services Showcased
+## Sections
 
-- Custom website development
-- Web application development
-- Mobile application development
-- AI solutions and AI agents
-- Business process automation
-- Custom software development
-- IT training
+| # | Scene | Purpose |
+|---|-------|---------|
+| 01 | Intro | Hero headline with 3D laptop |
+| 02 | The Craft | Keycap → wordmark → snake-wave animation (WebGL only) |
+| 03 | The Idea | Brand story and the "brief" |
+| 04 | Process | Discover → Define → Create → Deliver |
+| 05 | Capabilities | 7 service cards (AI, web, apps, mobile, automation, custom software, training) |
+| 06 | Products | PGWalla (housing) and Vebbo (learning) |
+| 07 | Contact | Project brief form |
+| 08 | FAQs | Five common questions |
 
-## Technologies Used
+## Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Fonts
+- **HTML5 / CSS3 / vanilla JS** — a single self-contained file, no build step
+- **[Three.js r128](https://threejs.org/)** loaded from cdnjs (`defer`)
+- **Google Fonts** — Space Grotesk (display) and DM Sans (body)
+- **Canvas 2D** for procedural textures, the laptop screen UI and keycap legends
 
-## Project Structure
+## Getting Started
 
-```text
-SarthiHub-Tech/
-│
-├── index.html       # Main website
-└── README.md        # Project documentation
-```
-
-## Run Locally
-
-No framework or build process is required.
-
-1. Clone the repository:
+No installation or build is required.
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+# Option 1: open directly
+open "sarthihub-horizontal-storytelling (3).html"
+
+# Option 2: serve locally (recommended)
+npx serve .
+# or
+python3 -m http.server 8000
 ```
 
-2. Open the project folder.
+Then visit `http://localhost:8000` (or the port shown). An internet connection is needed for Three.js and Google Fonts.
 
-3. Open `index.html` in your browser.
-
-Alternatively, use the Live Server extension in Visual Studio Code.
-
-## Contact Form Configuration
-
-The contact form currently contains a placeholder endpoint:
-
-```html
-action="REPLACE_WITH_FORM_ENDPOINT"
-```
-
-Before publishing, replace it with a working form endpoint, such as Formspree, Web3Forms, or your own backend API.
-
-The form will not successfully deliver enquiries until this is configured.
-
-## Before Deployment
-
-- [ ] Configure the contact form endpoint.
-- [ ] Add the official company email and phone/WhatsApp details.
-- [ ] Add the actual company address if required.
-- [ ] Add working Privacy Policy and Terms links.
-- [ ] Test navigation and animations on mobile and desktop.
-- [ ] Test the contact form submission.
+> **Tip:** Rename the file to `index.html` for deployment on Vercel, Netlify, GitHub Pages, etc.
 
 ## Deployment
 
-This website can be deployed using:
+Because the site is a single static file, deploy it anywhere static hosting is supported:
 
-- GitHub Pages
-- Vercel
-- Netlify
-- Any static web hosting provider
+```bash
+# Vercel
+npm i -g vercel
+vercel --prod
+```
 
-For Vercel, import the GitHub repository and deploy it as a static website. No build command is required.
+After deploying, update the `canonical`, `og:url` and JSON-LD URLs if you move to a custom domain.
 
-## Location
+## Customisation
 
-**SarthiHub Tech**  
-Ahmedabad, Gujarat, India.
+| What | Where |
+|------|-------|
+| Brand colours | `:root` CSS variables (`--accent`, `--ink`, `--page`, `--soft`) |
+| Fonts | Google Fonts `<link>` and `--display` / `--body` variables |
+| Copy, services, FAQs | The matching `<section>` blocks inside `#track` |
+| FAQ structured data | The `FAQPage` entries in the JSON-LD `<script>` — keep in sync with visible FAQs |
+| Wordmark text | `WORD` and `SOURCE_KEYS` in `initGL()` (must stay 13 keys) |
+| Laptop screen UI | `paintScreen()` in `initGL()` |
+| Animation timing | Scroll thresholds (e.g. `seg(s, 1.32, 1.76)`) and `snakePhase` in `render()` |
+| Auto-play pace | `pace` values inside `frame()` |
 
-## Copyright
+## Hooking Up the Contact Form
 
-© 2026 SarthiHub Tech. All rights reserved.
+The form currently validates input and shows a placeholder message — **it does not send data anywhere**. Connect it to your preferred endpoint in the `submit` handler at the bottom of the script:
+
+```js
+$('projectForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.currentTarget;
+  if (!f.reportValidity()) return;
+  const res = await fetch('https://your-endpoint.example/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.fromEntries(new FormData(f)))
+  });
+  $('formStatus').textContent = res.ok
+    ? 'Thanks — we will be in touch soon.'
+    : 'Something went wrong. Please try again.';
+});
+```
+
+Good options: Formspree, Web3Forms, Getform, or a serverless function.
+
+## Browser & Device Support
+
+- **Desktop (>700px):** full WebGL experience in modern Chrome, Edge, Firefox and Safari.
+- **Mobile (≤700px):** vertical stacked layout with the CSS laptop; WebGL, HUD and horizontal track are disabled for performance.
+- **Reduced motion:** animations and the horizontal track are disabled.
+- **No WebGL / Three.js blocked:** automatic fallback to the CSS laptop.
+
+## Performance Notes
+
+- Pixel ratio capped at 2; animation loop uses exponential damping.
+- Keyboard keys are shared geometry; hero keys' textures are cached.
+- Ambient motes are rendered as a single `Points` draw call.
+- Progress bar uses `scaleX` transforms rather than layout-triggering widths.
+
+## Project Structure
+
+```
+.
+├── index.html   # the entire site (HTML + CSS + JS)
+└── README.md
+```
+
+## Roadmap Ideas
+
+- Connect the contact form to a real endpoint
+- Add real product screenshots for PGWalla and Vebbo
+- Add `sitemap.xml`, `robots.txt` and a social preview image (`og:image`)
+- Self-host Three.js and fonts for offline use and privacy
+
+## About SarthiHub Tech
+
+SarthiHub Tech is an independent software studio based in **Ahmedabad, Gujarat, India**, building custom websites, web and mobile apps, AI agents, business automation and custom software — plus IT & AI training. Its own products include **PGWalla** (housing) and **Vebbo** (learning).
+
+## License
+
+© SarthiHub Tech. All rights reserved. Add a license file if you plan to open-source this project.
