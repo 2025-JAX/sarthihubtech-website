@@ -16,6 +16,8 @@ Canonical URL currently in the file: https://sarthihubtech-website-kocf.vercel.a
 - Expanded the FAQ from 9 to **15 answer-style questions**, including founder, founding date, DPIIT recognition, products, services and contact questions.
 - Added a **Quick answers** card for answer engines and AI summaries.
 - Removed all Vebbo references. **PGWalla** is the only own product listed.
+- Tuned hero typography spacing: `Space Grotesk` headings use looser line boxes so lines never collide, including “Big ideas deserve better software.” and the “Ideas in. / Software out.” card text.
+- Smooth first load: fonts are embedded, 3D init is deferred until the browser is idle, and the CSS laptop crossfades into the WebGL laptop only after its first frame is painted.
 
 ## Sections
 
@@ -40,7 +42,7 @@ No install needed. Either:
 - Double-click `index.html` to open it in a browser, or
 - Serve the folder: `python3 -m http.server 8000`, then open http://localhost:8000
 
-An internet connection is needed for the Google Fonts and the three.js CDN. Without it the page falls back to system fonts and the 3D hero will not render.
+DM Sans and Space Grotesk are embedded in `index.html` as base64 WOFF2, so the typeface is correct from the first paint with no font swap. An internet connection is only needed for the three.js CDN; without it the page uses the CSS laptop fallback.
 
 ## Deploy
 
@@ -88,7 +90,7 @@ Colours and fonts are CSS variables at the top of the stylesheet (`:root`).
 ## Dependencies
 
 - [three.js r128](https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js) via cdnjs (hero visuals)
-- Google Fonts: DM Sans and Space Grotesk
+- Fonts embedded in the HTML: DM Sans and Space Grotesk variable WOFF2 (no Google Fonts request)
 
 ## SEO / AEO / GEO
 
