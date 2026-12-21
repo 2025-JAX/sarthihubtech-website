@@ -1,10 +1,21 @@
 # SarthiHub Tech Website
 
-Single-page marketing site for **SarthiHub Tech**, a software studio in Ahmedabad, Gujarat, India that builds websites, web and mobile apps, AI agents and business automation.
+Single-page marketing site for **SarthiHub Tech**, a software studio in Ahmedabad, Gujarat, India that builds websites, web and mobile apps, AI agents, business automation and custom software.
 
-The whole site is **one self-contained HTML file** (`sarthihub_tech_pgwalla_animated.html`). HTML, CSS and JavaScript live together, and the PGWalla background photo is embedded as base64, so there is no build step and no asset folder to keep in sync.
+The whole site is **one self-contained HTML file** (`index.html`). HTML, CSS and JavaScript live together, and the PGWalla background photo is embedded as base64, so there is no build step and no asset folder to keep in sync.
 
-Canonical URL: https://sarthihubtech-website-kocf.vercel.app/
+Canonical URL currently in the file: https://sarthihubtech-website-kocf.vercel.app/ — update it, along with the JSON-LD `@id` URLs, to the final live domain before publishing.
+
+## What is in this version
+
+- Original design, layout and sections preserved.
+- Added SEO / AEO / GEO content around the existing copy.
+- Added a text-only **Founders** section (no photos).
+  - Yash Thakkar — Founder & CEO
+  - Nidhi Borad — Co-Founder & CTO
+- Expanded the FAQ from 9 to **15 answer-style questions**, including founder, founding date, DPIIT recognition, products, services and contact questions.
+- Added a **Quick answers** card for answer engines and AI summaries.
+- Removed all Vebbo references. **PGWalla** is the only own product listed.
 
 ## Sections
 
@@ -17,22 +28,27 @@ Canonical URL: https://sarthihubtech-website-kocf.vercel.app/
 | Capabilities | `#services` | Service cards with cursor-follow highlight |
 | Products | `#products` | PGWalla product card |
 | Contact | `#contact` | Project brief form, dark theme |
-| FAQs | `#faq` | Expandable questions |
+| FAQs | `#faq` | 15 expandable questions |
+| Founders | `#founders` | Text-only founder cards + quick answers |
 
-Extras: a "Play film" button that auto-plays the story, chapter dots, a scroll progress bar and a skip link for keyboard users.
+Extras: a "Play film" button that auto-plays the story, chapter dots, a scroll progress bar, a skip link for keyboard users, and nav/footer links to the Founders section.
 
 ## Run it locally
 
 No install needed. Either:
 
-- Double-click the HTML file to open it in a browser, or
+- Double-click `index.html` to open it in a browser, or
 - Serve the folder: `python3 -m http.server 8000`, then open http://localhost:8000
 
 An internet connection is needed for the Google Fonts and the three.js CDN. Without it the page falls back to system fonts and the 3D hero will not render.
 
 ## Deploy
 
-It is a static file, so any static host works (Vercel, Netlify, GitHub Pages, Cloudflare Pages). Rename the file to `index.html` before deploying so it is served at the root, and update the `<link rel="canonical">` tag if the domain changes.
+It is a static file, so any static host works (Vercel, Netlify, GitHub Pages, Cloudflare Pages). `index.html` is already at the root, so it is served automatically.
+
+For GitHub Pages: **Settings → Pages → Deploy from a branch → main → / (root)**.
+
+Remember to update the canonical link and JSON-LD `@id` URLs to the final domain.
 
 ## Contact form
 
@@ -74,10 +90,18 @@ Colours and fonts are CSS variables at the top of the stylesheet (`:root`).
 - [three.js r128](https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js) via cdnjs (hero visuals)
 - Google Fonts: DM Sans and Space Grotesk
 
-## SEO
+## SEO / AEO / GEO
 
-The head contains a title, meta description, canonical link and JSON-LD structured data. Update these if the business name, location or services change.
+- Meta: title, description, keywords, author, `geo.region`, `geo.placename`, `geo.position`, `ICBM`, `og:locale`, Open Graph and Twitter tags.
+- JSON-LD `@graph`: `Organization` (legal name, founding date, full Ahmedabad address, contact details, founders), two `Person` founder nodes, `WebSite`, service `ItemList` and `FAQPage` with 15 questions.
+- AEO: concise question-and-answer copy in the FAQ and a "Quick answers" definition list for AI/answer engines.
+- GEO: Ahmedabad / Gujarat / India location copy, local meta tags and local address structured data.
+
+Update these if the business name, founders, location, services or domain change.
 
 ## Project info
 
-SarthiHub Tech, Ahmedabad, Gujarat, India
+SarthiHub Tech LLP  
+Founders: Yash Thakkar (Founder & CEO), Nidhi Borad (Co-Founder & CTO)  
+DPIIT-recognised startup · Ahmedabad, Gujarat, India  
+Email: contact@sarthihubtech.com · Phone: +91-7043740396
