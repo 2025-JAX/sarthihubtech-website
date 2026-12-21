@@ -17,6 +17,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SarthiHub Tech — Custom Software">
 <meta name="twitter:description" content="Websites, apps, AI agents and automation, built from your brief.">
+<meta name="keywords" content="SarthiHub Tech, software company Ahmedabad, web development Ahmedabad, mobile app development Ahmedabad, AI agents Gujarat, business automation, custom software Ahmedabad, PGWalla, DPIIT recognised startup">
+<meta name="author" content="SarthiHub Tech LLP">
+<meta name="geo.region" content="IN-GJ">
+<meta name="geo.placename" content="Ahmedabad, Gujarat, India">
+<meta name="geo.position" content="23.0225;72.5714">
+<meta name="ICBM" content="23.0225,72.5714">
+<meta property="og:locale" content="en_IN">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -479,11 +486,38 @@ details p{font-size:12px;color:var(--muted);max-width:660px;margin:8px 0 0;line-
 .sw>span{display:inline-block;transition:transform 1.05s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--k,0)*75ms)}
 .rv-on .split:not(.in) .sw>span{transform:translateY(118%)}
 .vsec .service,.vsec .step{background-image:radial-gradient(260px circle at var(--mx,-400px) var(--my,-400px),rgba(206,157,58,.18),transparent 70%)}
+
+/* Founder + answer-engine content (additive; existing sections untouched) */
+.vsec.founders{background:var(--soft)}
+.founders-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,54px);align-items:start;margin-top:clamp(28px,5vw,52px)}
+.founder-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.founder-card{position:relative;overflow:hidden;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 18px 40px rgba(36,28,15,.06);transition:transform .5s cubic-bezier(.22,1,.36,1),border-color .3s ease,box-shadow .3s ease}
+.founder-card:hover{transform:translateY(-5px);border-color:#d8c09d;box-shadow:0 22px 46px rgba(37,28,9,.09)}
+.founder-card::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(201,154,59,.16) 50%,transparent 60%);transform:translateX(-120%);transition:transform .9s ease;pointer-events:none}
+.founder-card:hover::before{transform:translateX(120%)}
+.founder-monogram{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:var(--ink);color:var(--accent);font:700 22px var(--display);letter-spacing:-.05em;margin-bottom:20px}
+.founder-meta{display:flex;flex-direction:column;gap:4px}
+.founder-meta strong{font:700 clamp(19px,1.7vw,24px) var(--display);letter-spacing:-.04em}
+.founder-meta span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);font-weight:700}
+.founder-card p{font-size:14.5px;color:var(--muted);line-height:1.6;margin:14px 0 0}
+.answer-card{border:1px solid var(--line);background:var(--surface);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 18px 40px rgba(36,28,15,.05)}
+.answer-card .eyebrow{color:var(--accent-deep)}
+.answer-card h3{font-size:clamp(20px,2vw,26px);margin:14px 0 18px}
+.answer-card dl{margin:0}
+.answer-card dl>div{padding:13px 0;border-top:1px solid var(--line)}
+.answer-card dt{font:600 10px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.answer-card dd{margin:5px 0 0;font-size:14px;color:var(--ink);line-height:1.5}
+.answer-card dd a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px}
+.local-note{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);max-width:860px;line-height:1.65}
+@media(max-width:900px){.founders-layout{grid-template-columns:1fr}.founder-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.founder-grid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://sarthihubtech-website-kocf.vercel.app/#organization","name":"SarthiHub Tech","url":"https://sarthihubtech-website-kocf.vercel.app/","description":"Custom websites, web applications, mobile apps, AI agents, business automation and custom software.","address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressRegion":"Gujarat","addressCountry":"IN"}},
+{"@type":"Organization","@id":"https://sarthihubtech-website-kocf.vercel.app/#organization","name":"SarthiHub Tech","legalName":"SarthiHub Tech LLP","url":"https://sarthihubtech-website-kocf.vercel.app/","description":"Custom websites, web applications, mobile apps, AI agents, business automation and custom software.","foundingDate":"2023-11-28","email":"contact@sarthihubtech.com","telephone":"+91-7043740396","address":{"@type":"PostalAddress","streetAddress":"G-101, J.B.R Residency, Opp. Satyam Complex, Sola Police Station","addressLocality":"Ahmedabad","addressRegion":"Gujarat","postalCode":"380060","addressCountry":"IN"},"founder":[{"@id":"https://sarthihubtech-website-kocf.vercel.app/#founder-yash"},{"@id":"https://sarthihubtech-website-kocf.vercel.app/#founder-nidhi"}],"knowsAbout":["Web development","Mobile app development","Artificial intelligence","Cloud engineering","Product design","Business automation"],"areaServed":{"@type":"AdministrativeArea","name":"Gujarat, India"},"sameAs":["https://pgwalla.com"]},
 {"@type":"WebSite","@id":"https://sarthihubtech-website-kocf.vercel.app/#website","url":"https://sarthihubtech-website-kocf.vercel.app/","name":"SarthiHub Tech","publisher":{"@id":"https://sarthihubtech-website-kocf.vercel.app/#organization"},"inLanguage":"en-IN"},
+{"@type":"Person","@id":"https://sarthihubtech-website-kocf.vercel.app/#founder-yash","name":"Yash Thakkar","jobTitle":"Founder & CEO","worksFor":{"@id":"https://sarthihubtech-website-kocf.vercel.app/#organization"},"description":"Leads product strategy, partnerships and growth. Spends his days in PG buildings, college gates and pull requests."},
+{"@type":"Person","@id":"https://sarthihubtech-website-kocf.vercel.app/#founder-nidhi","name":"Nidhi Borad","jobTitle":"Co-Founder & CTO","worksFor":{"@id":"https://sarthihubtech-website-kocf.vercel.app/#organization"},"description":"Owns architecture and AI: LLM workflows, voice onboarding, assistants and the systems that run them."},
 {"@type":"ItemList","name":"SarthiHub Tech services","itemListElement":[{"@type":"ListItem","position":1,"name":"AI solutions and agents"},{"@type":"ListItem","position":2,"name":"Websites and landing pages"},{"@type":"ListItem","position":3,"name":"Web applications"},{"@type":"ListItem","position":4,"name":"Mobile apps"},{"@type":"ListItem","position":5,"name":"Business automation"},{"@type":"ListItem","position":6,"name":"Custom software"},{"@type":"ListItem","position":7,"name":"IT training"}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does SarthiHub Tech sell ready-made software?","acceptedAnswer":{"@type":"Answer","text":"No. Client projects are built around the client's requirements, with scope, design and features agreed before development."}},
@@ -494,7 +528,13 @@ details p{font-size:12px;color:var(--muted);max-width:660px;margin:8px 0 0;line-
 {"@type":"Question","name":"Do I need a technical brief?","acceptedAnswer":{"@type":"Answer","text":"No. Bring the challenge, the people it affects and the outcome you want. We help shape the right solution before a line of code is written."}},
 {"@type":"Question","name":"Will I see progress while it is being built?","acceptedAnswer":{"@type":"Answer","text":"Yes. We design and develop in reviewable stages, so you stay part of the journey from the first conversation to launch."}},
 {"@type":"Question","name":"What happens after launch?","acceptedAnswer":{"@type":"Answer","text":"We prepare for real use, then plan improvements around feedback."}},
-{"@type":"Question","name":"Do you offer training?","acceptedAnswer":{"@type":"Answer","text":"Yes. We run hands-on IT and AI learning for students and teams, grounded in practical projects."}}
+{"@type":"Question","name":"Do you offer training?","acceptedAnswer":{"@type":"Answer","text":"Yes. We run hands-on IT and AI learning for students and teams, grounded in practical projects."}},
+{"@type":"Question","name":"Who founded SarthiHub Tech?","acceptedAnswer":{"@type":"Answer","text":"SarthiHub Tech was founded by Yash Thakkar (Founder & CEO) and Nidhi Borad (Co-Founder & CTO)."}},
+{"@type":"Question","name":"When was SarthiHub Tech founded?","acceptedAnswer":{"@type":"Answer","text":"SarthiHub Tech LLP was incorporated in Ahmedabad on 28 November 2023."}},
+{"@type":"Question","name":"Is SarthiHub Tech a DPIIT-recognised startup?","acceptedAnswer":{"@type":"Answer","text":"Yes. SarthiHub Tech is recognised by the Department for Promotion of Industry and Internal Trade, Government of India."}},
+{"@type":"Question","name":"Which product has SarthiHub Tech built?","acceptedAnswer":{"@type":"Answer","text":"SarthiHub Tech built PGWalla for housing."}},
+{"@type":"Question","name":"Which services does SarthiHub Tech offer in Ahmedabad?","acceptedAnswer":{"@type":"Answer","text":"SarthiHub Tech offers websites, web applications, mobile apps, AI agents, business automation, custom software and IT & AI training from Ahmedabad, Gujarat."}},
+{"@type":"Question","name":"How can I contact SarthiHub Tech?","acceptedAnswer":{"@type":"Answer","text":"Email contact@sarthihubtech.com or call +91-7043740396."}}
 ]}]}
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
@@ -509,6 +549,7 @@ details p{font-size:12px;color:var(--muted);max-width:660px;margin:8px 0 0;line-
     <a href="#services">Capabilities</a>
     <a href="#products">Products</a>
     <a href="#faq">FAQs</a>
+    <a href="#founders">Founders</a>
   </nav>
   <a class="pill" href="#contact">Start a project ↗</a>
   <button class="menu" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
@@ -734,7 +775,48 @@ details p{font-size:12px;color:var(--muted);max-width:660px;margin:8px 0 0;line-
 <details><summary>What happens after launch?</summary><p>We prepare for real use, then plan improvements around feedback.</p></details>
 <details><summary>Do you offer training?</summary><p>Yes. We run hands-on IT and AI learning for students and teams, grounded in practical projects.</p></details>
 <details><summary>Where are you based?</summary><p>SarthiHub Tech is based in Ahmedabad, Gujarat, India.</p></details>
+<details><summary>Who founded SarthiHub Tech?</summary><p>SarthiHub Tech was founded by Yash Thakkar (Founder &amp; CEO) and Nidhi Borad (Co-Founder &amp; CTO).</p></details>
+<details><summary>When was SarthiHub Tech founded?</summary><p>SarthiHub Tech LLP was incorporated in Ahmedabad on 28 November 2023.</p></details>
+<details><summary>Is SarthiHub Tech a DPIIT-recognised startup?</summary><p>Yes. SarthiHub Tech is recognised by the Department for Promotion of Industry and Internal Trade, Government of India.</p></details>
+<details><summary>Which product has SarthiHub Tech built?</summary><p>SarthiHub Tech built PGWalla for housing.</p></details>
+<details><summary>Which services does SarthiHub Tech offer in Ahmedabad?</summary><p>SarthiHub Tech offers websites, web applications, mobile apps, AI agents, business automation, custom software and IT &amp; AI training from Ahmedabad, Gujarat.</p></details>
+<details><summary>How can I contact SarthiHub Tech?</summary><p>Email <a href="mailto:contact@sarthihubtech.com">contact@sarthihubtech.com</a> or call <a href="tel:+917043740396">+91-7043740396</a>.</p></details>
             </div>
+          </div>
+        </section>
+
+        <section class="vsec founders" data-no="07" id="founders" data-scene="09" data-label="Founders" aria-labelledby="founders-title">
+          <div class="panel-inner">
+            <div class="eyebrow rv">07 / The people behind the work</div>
+            <h2 class="rv" id="founders-title">Founded by people who build.</h2>
+            <p class="lead rv">SarthiHub Tech was founded in Ahmedabad on 28 November 2023 by Yash Thakkar and Nidhi Borad. The founders stay involved in every project, from product strategy and partnerships to architecture, AI systems and delivery.</p>
+            <div class="founders-layout">
+              <div class="founder-grid">
+                <article class="founder-card rv">
+                  <div class="founder-monogram" aria-hidden="true">YT</div>
+                  <div class="founder-meta"><strong>Yash Thakkar</strong><span>Founder &amp; CEO</span></div>
+                  <p>Leads product strategy, partnerships and growth. Spends his days in PG buildings, college gates and pull requests.</p>
+                </article>
+                <article class="founder-card rv">
+                  <div class="founder-monogram" aria-hidden="true">NB</div>
+                  <div class="founder-meta"><strong>Nidhi Borad</strong><span>Co-Founder &amp; CTO</span></div>
+                  <p>Owns architecture and AI: LLM workflows, voice onboarding, assistants and the systems that run them.</p>
+                </article>
+              </div>
+              <aside class="answer-card rv" aria-label="SarthiHub Tech quick answers">
+                <div class="eyebrow">Quick answers</div>
+                <h3>SarthiHub Tech at a glance</h3>
+                <dl>
+                  <div><dt>Founded</dt><dd>28 November 2023, Ahmedabad, India</dd></div>
+                  <div><dt>Founders</dt><dd>Yash Thakkar and Nidhi Borad</dd></div>
+                  <div><dt>Product</dt><dd>PGWalla</dd></div>
+                  <div><dt>Recognition</dt><dd>DPIIT-recognised startup</dd></div>
+                  <div><dt>Services</dt><dd>Websites, apps, AI agents, automation and custom software</dd></div>
+                  <div><dt>Contact</dt><dd><a href="mailto:contact@sarthihubtech.com">contact@sarthihubtech.com</a><br><a href="tel:+917043740396">+91-7043740396</a></dd></div>
+                </dl>
+              </aside>
+            </div>
+            <p class="local-note rv">Based near Sola Police Station in Ahmedabad, Gujarat, SarthiHub Tech helps startups, small businesses and teams across India plan, design and ship websites, mobile apps, AI agents and custom software. The studio also builds and runs its own product, PGWalla.</p>
           </div>
         </section>
 </div>
@@ -745,7 +827,7 @@ details p{font-size:12px;color:var(--muted);max-width:660px;margin:8px 0 0;line-
     <div class="foot-cta"><p>Ideas in. <span>Software out.</span></p><a class="pill" href="#contact">Start a project ↗</a></div>
     <div class="foot-grid">
       <div><a class="logo" href="#home">SarthiHub Tech<small>Websites · Apps · AI · Automation</small></a><p class="fb">Custom websites, applications, AI agents and automation, built around your brief.</p></div>
-      <nav aria-label="Footer"><h4>Explore</h4><a href="#approach">Process</a><a href="#services">Capabilities</a><a href="#products">Products</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Footer"><h4>Explore</h4><a href="#approach">Process</a><a href="#services">Capabilities</a><a href="#products">Products</a><a href="#faq">FAQs</a><a href="#founders">Founders</a><a href="#contact">Contact</a></nav>
       <div><h4>What we build</h4><ul><li>AI solutions &amp; agents</li><li>Websites &amp; stores</li><li>Web applications</li><li>Mobile apps</li><li>Business automation</li><li>Custom software</li><li>IT &amp; AI training</li></ul></div>
       <div><h4>Studio</h4><p>Ahmedabad, Gujarat, India</p></div>
     </div>
